@@ -28,4 +28,11 @@ utilizando o Thunder Client.
 2. No terminal, execute:
 
 ```bash
-npm install
+# 1. Cria o package.json
+npm init -y
+
+# 2. Configura ES Modules
+npm pkg set type="module"
+
+# 3. Instala o Express
+npm install express
